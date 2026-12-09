@@ -8,14 +8,12 @@
 <meta name="theme-color" content="#1D1C1A">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
-<!-- Open Graph. Bytt [DOMENE] med ekte domene når siden får adresse. -->
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nb_NO">
 <meta property="og:site_name" content="Syltern Bygg og Rehabilitering AS">
 <meta property="og:title" content="Syltern Bygg og Rehabilitering AS – bygg og byggevarer i Brønnøysund">
 <meta property="og:description" content="Vi bygger nytt, bygger på og setter i stand. Og vi selger byggevarer til deg som gjør jobben selv, og til proffen.">
-<meta property="og:url" content="https://[DOMENE]/">
-<meta property="og:image" content="https://[DOMENE]/img/og.png">
+<meta property="og:image" content="img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Syltern Bygg og Rehabilitering AS. Bygge eller byggevarer, Brønnøysund.">
@@ -24,12 +22,12 @@
 <link rel="preload" href="fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 
-<!-- Kun bekreftede fakta. Telefon, adresse og åpningstider legges inn når de er bekreftet. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "Syltern Bygg og Rehabilitering AS",
+  "telephone": "+4741567424",
   "email": "post@sylternbygg.no",
   "address": {
     "@type": "PostalAddress",
@@ -51,8 +49,7 @@
   <div class="baand" aria-hidden="true"></div>
   <div class="topp__rad">
     <a class="merke" href="#" aria-label="Syltern Bygg og Rehabilitering AS, til toppen">
-      <span class="merke__navn">Syltern</span>
-      <span class="merke__under">Bygg og Rehabilitering AS</span>
+      <img src="img/syltern-logo.jpg" width="172" height="140" alt="Syltern Bygg og Rehabilitering AS">
     </a>
     <nav class="meny" aria-label="Hovedmeny">
       <ul>
@@ -62,7 +59,7 @@
         <li><a href="#kontakt">Kontakt</a></li>
       </ul>
     </nav>
-    <a class="ring-knapp" href="tel:[TELEFON-LENKE]">
+    <a class="ring-knapp" href="tel:+4741567424">
       <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
       <span>Ring <span class="ring-knapp__nr">oss</span></span>
     </a>
@@ -74,90 +71,21 @@
   <!-- ============ START: to innganger ============ -->
   <section class="start" aria-labelledby="start-tittel">
     <div class="start__tekst">
-      <p class="sted"><span class="sted__strek" aria-hidden="true"></span>Brønnøysund</p>
-      <h1 id="start-tittel">Skal du bygge, eller trenger du materialer?</h1>
-      <p class="start__ingress">Vi bygger nytt, bygger på og setter i stand. Og vi driver byggevarehandel for deg som gjør jobben selv, og for proffen.</p>
-    </div>
-
-    <!-- Målelinje over de to inngangene. Delt der kundene deles. -->
-    <div class="innganger">
-      <div class="maal maal--start" aria-hidden="true" data-tegn>
-        <span class="maal__del maal__del--a"><span class="maal__tall">A</span></span>
-        <span class="maal__del maal__del--b"><span class="maal__tall">B</span></span>
+      <p class="sted"><span class="sted__strek" aria-hidden="true"></span>Brønnøysund · Etablert i 2000</p>
+      <h1 id="start-tittel">Nybygg, tilbygg og byggevarer</h1>
+      <p class="start__ingress">Vi bygger hus og hytter, utvider boliger og setter eldre bygg i stand. I byggevarehandelen vår finner du materialer til jobben du gjør selv.</p>
+      <div class="start__valg">
+        <a class="knapp knapp--a" href="#bygge">Jeg skal bygge</a>
+        <a class="knapp knapp--b" href="#byggevarer">Jeg trenger materialer</a>
       </div>
-
-      <a class="inngang inngang--a" href="#bygge">
-        <span class="inngang__merke">A · Bygge</span>
-        <span class="inngang__tittel">Jeg skal bygge, bygge på eller sette i stand</span>
-        <span class="inngang__liste">Hus og hytte · Tilbygg · Rehabilitering · Næringsbygg · Asbestsanering</span>
-        <span class="inngang__pil">Se hva vi bygger <span aria-hidden="true">→</span></span>
-        <!-- BILDEFLATE 1: kan byttes med foto fra byggeplass -->
-        <span class="bildeflate bildeflate--a" aria-hidden="true">
-          <svg viewBox="0 0 320 210" class="tegning">
-            <g class="t-strek">
-              <path d="M30 196H290"/>
-              <path d="M50 196V96M270 196V96"/>
-              <path d="M38 104L160 28L282 104"/>
-              <path d="M50 96H270"/>
-            </g>
-            <g class="t-tynn">
-              <path d="M76 196V96M102 196V96M128 196V96M154 196V96M180 196V96M206 196V96M232 196V96M258 196V96"/>
-              <path d="M50 146H270"/>
-              <path d="M88 82L160 37L232 82M88 82H232"/>
-              <path d="M160 37V96"/>
-            </g>
-            <g class="t-rod">
-              <circle cx="232" cy="96" r="17"/>
-              <path d="M245 84L262 66H292"/>
-            </g>
-            <text x="266" y="61" class="t-tekst t-tekst--rod">A1</text>
-            <g class="t-maal">
-              <path d="M50 204H270M50 199V209M270 199V209"/>
-              <path d="M46 208L54 200M266 208L274 200"/>
-            </g>
-          </svg>
-          <span class="bildeflate__lapp">[BILDE 1]</span>
-        </span>
-      </a>
-
-      <a class="inngang inngang--b" href="#byggevarer">
-        <span class="inngang__merke">B · Byggevarer</span>
-        <span class="inngang__tittel">Jeg trenger materialer</span>
-        <span class="inngang__liste">For deg som gjør jobben selv · For proffen</span>
-        <span class="inngang__pil">Til byggevarehandelen <span aria-hidden="true">→</span></span>
-        <!-- BILDEFLATE 2: kan byttes med foto fra butikken/lageret -->
-        <span class="bildeflate bildeflate--b" aria-hidden="true">
-          <svg viewBox="0 0 240 210" class="tegning">
-            <g class="t-strek">
-              <path d="M16 20V200M224 20V200"/>
-              <path d="M16 112H224M16 200H224"/>
-            </g>
-            <g class="t-tynn">
-              <rect x="28" y="72" width="38" height="38"/><rect x="70" y="72" width="38" height="38"/><rect x="112" y="72" width="38" height="38"/>
-              <rect x="49" y="32" width="38" height="38"/><rect x="91" y="32" width="38" height="38"/>
-              <rect x="160" y="88" width="52" height="22"/><rect x="160" y="64" width="52" height="22"/>
-              <rect x="28" y="160" width="70" height="38"/><rect x="104" y="174" width="110" height="24"/><rect x="118" y="148" width="82" height="24"/>
-            </g>
-            <g class="t-aar">
-              <path d="M40 91a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M44 91a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
-              <path d="M82 91a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M86 91a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
-              <path d="M124 91a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M128 91a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
-              <path d="M61 51a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M65 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
-              <path d="M103 51a7 7 0 1 0 14 0a7 7 0 1 0 -14 0M107 51a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>
-            </g>
-          </svg>
-          <span class="bildeflate__lapp">[BILDE 2]</span>
-        </span>
-      </a>
     </div>
+    <img class="start__foto" src="img/firmabygget.webp" width="1440" height="1080" fetchpriority="high" alt="Firmabygget til Syltern Bygg og Rehabilitering i Brønnøysund">
   </section>
 
   <!-- ============ A: DET VI BYGGER ============ -->
   <section class="bygge" id="bygge" aria-labelledby="bygge-tittel">
     <header class="ark-hode">
-      <span class="ark-hode__bokstav" aria-hidden="true">A</span>
       <div>
-        <p class="ark-hode__merke">Ark A · Bygge</p>
         <h2 id="bygge-tittel">Det vi bygger</h2>
         <p class="ark-hode__ingress">Nytt, påbygd eller satt i stand. For private, for bedrifter og for det offentlige.</p>
       </div>
@@ -264,16 +192,14 @@
         <p>Vi setter i gang. Lurer du på noe underveis, spør du oss direkte.</p>
       </li>
     </ol>
-    <p class="slik__videre"><a href="#kontakt">Første steg er en telefon <span aria-hidden="true">→</span></a></p>
+    <p class="slik__videre"><a href="#kontakt">Fortell oss om prosjektet <span aria-hidden="true">→</span></a></p>
   </section>
 
   <!-- ============ B: BYGGEVAREHANDELEN ============ -->
   <section class="varer" id="byggevarer" aria-labelledby="varer-tittel">
     <div class="varer__innhold">
       <header class="ark-hode ark-hode--b">
-        <span class="ark-hode__bokstav" aria-hidden="true">B</span>
         <div>
-          <p class="ark-hode__merke">Ark B · Byggevarer</p>
           <h2 id="varer-tittel">Byggevarehandelen</h2>
           <p class="ark-hode__ingress">Butikken er for alle som skal bygge, enten du gjør det på fritiden eller lever av det.</p>
         </div>
@@ -290,14 +216,9 @@
         </div>
       </div>
 
-      <ul class="lapper" aria-label="Om butikken">
-        <li class="lapp"><span class="lapp__hva">Adresse</span><span class="lapp__verdi"><span class="ph">[ADRESSE BUTIKK]</span>, Brønnøysund</span></li>
-        <li class="lapp"><span class="lapp__hva">Åpent</span><span class="lapp__verdi"><span class="ph">[ÅPNINGSTIDER]</span></span></li>
-        <li class="lapp"><span class="lapp__hva">Vi har</span><span class="lapp__verdi"><span class="ph">[VAREUTVALG]</span></span></li>
-      </ul>
+      <p class="butikk-kontakt"><a class="knapp" href="mailto:post@sylternbygg.no?subject=Sp%C3%B8rsm%C3%A5l%20om%20byggevarer">Spør om byggevarer</a></p>
     </div>
 
-    <!-- BILDEFLATE 3: kan byttes med foto av butikken eller lageret -->
     <figure class="bildeflate bildeflate--hylle">
       <svg viewBox="0 0 360 420" class="tegning" role="img" aria-labelledby="hylle-tekst">
         <title id="hylle-tekst">Tegning av en lagerhylle med trelast sett fra enden</title>
@@ -322,17 +243,16 @@
           <path d="M133 60a9 9 0 1 0 18 0a9 9 0 1 0 -18 0M138 60a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
         </g>
       </svg>
-      <figcaption class="bildeflate__lapp">[BILDE 3]</figcaption>
     </figure>
   </section>
 
   <!-- ============ KONTAKT ============ -->
   <section class="kontakt" id="kontakt" aria-labelledby="kontakt-tittel">
-    <h2 id="kontakt-tittel" class="kontakt__tittel">Ring oss. Det går raskest.</h2>
+    <h2 id="kontakt-tittel" class="kontakt__tittel">Fortell oss om prosjektet ditt</h2>
 
     <div class="tlf">
-      <div class="maal maal--tlf" aria-hidden="true" data-tegn><span class="maal__del"><span class="maal__tall">Telefon</span></span></div>
-      <a class="tlf__nr" href="tel:[TELEFON-LENKE]"><span class="ph ph--stor">[TELEFON]</span></a>
+      <div class="maal maal--tlf" aria-hidden="true" data-tegn><span class="maal__del"><span class="maal__tall">Pål Hansen · Daglig leder</span></span></div>
+      <a class="tlf__nr" href="tel:+4741567424">415 67 424</a>
     </div>
 
     <div class="kontakt__resten">
@@ -366,12 +286,11 @@
         <th scope="row">Sted</th><td>Brønnøysund</td>
       </tr>
       <tr>
-        <th scope="row">Telefon</th><td><a href="tel:[TELEFON-LENKE]"><span class="ph">[TELEFON]</span></a></td>
+        <th scope="row">Telefon</th><td><a href="tel:+4741567424">415 67 424</a></td>
         <th scope="row">E-post</th><td><a href="mailto:post@sylternbygg.no">post@sylternbygg.no</a></td>
       </tr>
       <tr>
-        <th scope="row">Etablert</th><td><span class="ph">[ÅR ETABLERT]</span></td>
-        <th scope="row">Ark</th><td>A + B</td>
+        <th scope="row">Etablert</th><td colspan="3">2000</td>
       </tr>
     </tbody>
   </table>
